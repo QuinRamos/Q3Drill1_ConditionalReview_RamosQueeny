@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- PyScript-->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    
+<!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+   
+    <title>Q3 Simple Average Finder</title>
+
+ <!-- Internal CSS -->
+   <style>
+        body{
+            text-align: center;
+            margin-top: 100px;
+            background-color:whitesmoke;
+        }
+       
+        .container{
+            background: rgb(233, 189, 189);
+            padding: 50px;
+            border-radius: 15px;
+            width: 500px;
+            box-shadow: 0 4px 8px;
+        }
+        
+        h1{
+            margin-bottom: 30px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        p{
+            font-family:'Times New Roman', Times, serif ;
+        }
+
+        .label{
+            display: block;
+            text-align: left;
+            font-family: Times;
+            font-size: large;
+        }
+        
+        input{
+            margin: 10px 0;
+            width: 100%;
+            padding: 8px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        
+        button{
+            margin-top: 10px;
+
+        }
+        
+        #result{
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+     </style>
+</head>
+
+<!-- Average Finder -->
+<body>
+    <div class="container">
+    <h1> Simple Average Finder</h1>
+    <p>Check your subject grade state through this average finder.</p><br>
+    
+        <label for="score1" class="label">Overall Assessments Score:</label>
+        <input type="number" id="score1" class="form-label" placeholder="Enter score (0-100)">
+
+        <br><br>
+
+        <label for="score2" class="label">Overall Orals/Participation Score:</label>
+        <input type="number" id="score2" class="form-label" placeholder="Enter score (0-100)">
+
+        <br><br> 
+
+        <button py-click="find_average" class="btn btn-secondary">Compute</button>
+        <div id="result"></div>
+    </div>
+    
+    <!-- Python File -->
+    <py-script src="main.py"></py-script>
+
+</body>
+</html>
